@@ -1,0 +1,2475 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="dashboard">
+  <meta name="design-style" content="canopy">
+  <title>2026 無間科技歲末員工旅遊｜有里有我，暖暖過聖誕 行前手冊</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/tabler-icons.min.css">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Canopy earth strata) */
+      --background: #faf6ef;
+      --surface-container-low: #f0eae0;
+      --surface-container: #e8e0d2;
+      --surface-container-high: #ddd3c2;
+
+      /* Ink */
+      --on-surface: #2a302b;
+      --on-surface-variant: #4a524b;
+
+      /* Lines */
+      --outline: #737872;
+      --outline-variant: #cbc5b8;
+
+      /* Accents */
+      --primary: #366948;
+      --on-primary: #ffffff;
+      --primary-container: #d8efe0;
+      --on-primary-container: #1f4d30;
+      --secondary: #5c635c;
+      --tertiary: #8f5822;
+      --tertiary-container: #f2d4a7;
+      --on-tertiary-container: #6e3f0c;
+      --error: #b83230;
+      --on-error: #ffffff;
+      --error-container: #f9dedc;
+      --on-error-container: #7a1c1b;
+
+      /* Semantic */
+      --positive: #366948;
+      --warning: #8f5822;
+      --focus: #366948;
+
+      /* Data series */
+      --data-1: #366948;
+      --data-2: #8f5822;
+      --data-3: #a85438;
+      --data-4: #4b6b78;
+      --data-context: #b5b0a3;
+
+      /* Fonts (Chinese Taiwan + Canopy pairing) */
+      --font-headline: 'Noto Serif TC', 'Literata', serif;
+      --font-body: 'Noto Sans TC', 'Nunito Sans', sans-serif;
+      --font-label: 'Geist Mono', 'Noto Sans TC', monospace;
+
+      /* Type scale (Dashboard / Explorer) */
+      --display-size: clamp(1.75rem, 1.35rem + 1.4vw, 2.35rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Shape */
+      --rounded-sm: 0.25rem;
+      --rounded: 0.625rem;
+      --rounded-lg: 1rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --shadow-soft: 0 4px 20px rgb(42 48 43 / 0.06);
+      --shadow-soft-hover: 0 8px 28px rgb(42 48 43 / 0.1);
+      --border-soft: 1px solid rgb(203 197 184 / 0.7);
+      --border-strong: 2px solid var(--primary);
+      --focus-glow: 0 0 0 3px rgb(54 105 72 / 0.3);
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1080px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+      box-shadow: var(--focus-glow);
+    }
+
+    /* Typography helpers */
+    .kicker {
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--tertiary);
+      margin: 0 0 var(--space-xs) 0;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .mono-code {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--display-size);
+      line-height: 1.18;
+      margin: 0 0 var(--space-sm) 0;
+      color: var(--on-surface);
+    }
+    h2 {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--headline-size);
+      line-height: 1.25;
+      margin: 0 0 var(--space-sm) 0;
+      color: var(--on-surface);
+    }
+    h3 {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      line-height: 1.35;
+      margin: 0 0 var(--space-xs) 0;
+      color: var(--on-surface);
+    }
+    p {
+      margin: 0 0 var(--space-sm) 0;
+      max-width: 65ch;
+    }
+    p:last-child { margin-bottom: 0; }
+    .muted { color: var(--on-surface-variant); }
+
+    /* Header block */
+    .hero-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--border-soft);
+    }
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .pill-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded-full);
+      font-size: var(--label-size);
+      font-weight: 700;
+      background-color: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+    }
+    .pill-tag.is-green {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .pill-tag.is-alert {
+      background-color: var(--error-container);
+      color: var(--on-error-container);
+    }
+
+    /* 5-Page Navigation Tabs */
+    .tab-nav {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: var(--space-sm);
+      background-color: var(--surface-container-low);
+      padding: var(--space-sm);
+      border-radius: var(--rounded-lg);
+    }
+    .tab-btn {
+      appearance: none;
+      border: 0;
+      background-color: transparent;
+      color: var(--on-surface-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-sm);
+      min-height: 44px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: var(--space-xs);
+      text-align: left;
+      transition: background-color var(--dur-short) var(--ease-in-out), color var(--dur-short) var(--ease-in-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .tab-btn:hover {
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+    }
+    .tab-btn.is-active {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-soft);
+    }
+    .tab-btn .tab-num {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      opacity: 0.85;
+    }
+    .tab-btn .tab-title {
+      font-weight: 700;
+      font-size: 0.875rem;
+      line-height: 1.25;
+    }
+
+    /* Panels */
+    .tab-panel {
+      display: none;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+    .tab-panel.is-active {
+      display: flex;
+      animation: fadeSlideIn var(--dur-long) var(--ease-out);
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Canopy Cards */
+    .card {
+      background-color: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      border: 0;
+    }
+    .card.is-leaf-highlight {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .card.is-leaf-highlight .muted {
+      color: var(--on-primary-container);
+      opacity: 0.86;
+    }
+    .card.is-leaf-highlight h2,
+    .card.is-leaf-highlight h3 {
+      color: var(--on-primary-container);
+    }
+    .card.is-interactive {
+      box-shadow: var(--shadow-soft);
+      transition: box-shadow var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
+    }
+    .card.is-interactive:hover {
+      box-shadow: var(--shadow-soft-hover);
+      transform: translateY(-2px);
+    }
+    .card.is-warm-band {
+      background-color: var(--surface-container);
+    }
+    .card.is-warning-band {
+      background-color: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+    }
+    .card.is-warning-band h3 {
+      color: var(--on-tertiary-container);
+    }
+
+    /* Grids */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+    .asymmetric-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(155px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .metric-tile {
+      background-color: var(--background);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+    .metric-val {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.625rem;
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+      margin: var(--space-xs) 0;
+    }
+
+    /* Canopy Almanac Rhythm Strip */
+    .season-strip {
+      background-color: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .season-strip-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .season-cells {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .season-cell-btn {
+      appearance: none;
+      border: 0;
+      border-radius: var(--rounded);
+      padding: var(--space-sm);
+      min-height: 44px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-xs);
+      text-align: left;
+      background-color: var(--surface-container-high);
+      color: var(--on-surface);
+      transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-short) var(--ease-in-out);
+    }
+    .season-cell-btn:hover { transform: translateY(-2px); }
+    .season-cell-btn.is-prep {
+      background-color: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+    }
+    .season-cell-btn.is-peak {
+      background-color: var(--primary);
+      color: var(--on-primary);
+    }
+    .season-cell-btn .cell-time {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      opacity: 0.9;
+    }
+    .season-cell-btn .cell-name {
+      font-weight: 700;
+      font-size: 0.875rem;
+      line-height: 1.3;
+    }
+
+    /* Buttons */
+    .btn {
+      appearance: none;
+      border: 0;
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 44px;
+      font-weight: 700;
+      font-size: 0.9375rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      transition: background-color var(--dur-short) var(--ease-in-out), transform var(--dur-micro) var(--ease-out), opacity var(--dur-short) var(--ease-in-out);
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background-color: var(--on-primary-container);
+    }
+    .btn-secondary {
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background-color: var(--surface-container-high);
+    }
+    .btn-danger {
+      background-color: var(--error-container);
+      color: var(--on-error-container);
+    }
+    .btn-danger.is-armed {
+      background-color: var(--error);
+      color: var(--on-error);
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .chip-btn {
+      appearance: none;
+      border: var(--border-soft);
+      background-color: var(--background);
+      color: var(--on-surface);
+      border-radius: var(--rounded-full);
+      padding: var(--space-xs) var(--space-md);
+      min-height: 44px;
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-short) var(--ease-in-out), color var(--dur-short) var(--ease-in-out);
+    }
+    .chip-btn:hover { background-color: var(--surface-container); }
+    .chip-btn.is-active {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    /* Form Controls */
+    .form-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      flex: 1 1 200px;
+    }
+    .field-label {
+      font-weight: 700;
+      font-size: 0.875rem;
+      color: var(--on-surface);
+    }
+    .text-input, .select-input {
+      background-color: var(--background);
+      border: var(--border-soft);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 44px;
+      width: 100%;
+      color: var(--on-surface);
+      transition: box-shadow var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+    }
+    .select-input { padding-right: var(--space-xl); }
+    .text-input:focus, .select-input:focus {
+      outline: 2px solid var(--focus);
+      outline-offset: 1px;
+    }
+
+    /* Timeline List */
+    .timeline-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: var(--space-md);
+      padding: var(--space-md);
+      background-color: var(--background);
+      border-radius: var(--rounded);
+    }
+    .timeline-time {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.875rem;
+      color: var(--tertiary);
+    }
+
+    /* Sky Castle Route SVG */
+    .route-diagram-wrap {
+      background-color: var(--background);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      border: var(--border-soft);
+    }
+    .route-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .guide-image {
+      width: 100%;
+      max-height: 560px;
+      display: block;
+      object-fit: contain;
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      cursor: zoom-in;
+    }
+    .guide-image-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+    .guide-image-grid figure { margin: 0; }
+    .guide-image-grid figcaption {
+      margin-top: var(--space-xs);
+      color: var(--on-surface-variant);
+      font-size: 0.8125rem;
+      text-align: center;
+    }
+    .hide-seek-step-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+    .hide-seek-example-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .hide-seek-area-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .hide-seek-example-grid figure,
+    .hide-seek-area-grid figure { margin: 0; }
+    .hide-seek-example-grid figcaption,
+    .hide-seek-area-grid figcaption {
+      margin-top: var(--space-xs);
+      color: var(--on-surface-variant);
+      font-size: 0.8125rem;
+      text-align: center;
+    }
+    .map-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .map-link i { font-size: 1.1em; }
+
+    /* Interactive 10-Table Floorplan */
+    .floorplan-wrap {
+      container-type: inline-size;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      background-color: var(--background);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      border: var(--border-soft);
+    }
+    .floorplan-landmark-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      padding-bottom: var(--space-xs);
+      border-bottom: var(--border-soft);
+    }
+    .floorplan-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    @container (max-width: 340px) {
+      .floorplan-grid { gap: var(--space-sm); }
+      .table-btn { padding: var(--space-sm); }
+    }
+    .table-btn {
+      appearance: none;
+      border: var(--border-soft);
+      background-color: var(--surface-container-low);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      min-height: 44px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-short) var(--ease-in-out), box-shadow var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .table-btn:hover {
+      background-color: var(--surface-container);
+      transform: translateY(-1px);
+    }
+    .table-btn.is-selected {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-soft);
+    }
+    .table-btn.is-mine {
+      box-shadow: 0 0 0 2px var(--tertiary);
+    }
+    .table-btn.is-selected .table-sub { color: var(--on-primary); opacity: 0.9; }
+    .table-head-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-xs);
+      width: 100%;
+    }
+    .table-id {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 1rem;
+    }
+    .table-sub {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      line-height: 1.4;
+    }
+
+    /* Diner Cards & Table */
+    .diner-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .diner-card {
+      background-color: var(--background);
+      border: var(--border-soft);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .diner-card.is-me {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--primary);
+    }
+    .diner-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+    .diner-name {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.125rem;
+    }
+    .diner-meta {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+    .diner-card.is-me .diner-meta { color: var(--on-primary-container); opacity: 0.88; }
+    .diner-meal {
+      font-weight: 600;
+      font-size: 0.9375rem;
+    }
+    .diner-drink {
+      font-size: 0.875rem;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .pin-me-btn {
+      appearance: none;
+      border: var(--border-soft);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      border-radius: var(--rounded);
+      padding: var(--space-xs) var(--space-sm);
+      min-height: 44px;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+    }
+    .diner-card.is-me .pin-me-btn {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    /* Data Table */
+    .table-scroll {
+      overflow-x: auto;
+      border-radius: var(--rounded);
+      background-color: var(--background);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+    }
+    th {
+      background-color: var(--surface-container);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-align: left;
+      padding: var(--space-sm) var(--space-md);
+      color: var(--on-surface);
+      white-space: nowrap;
+    }
+    td {
+      padding: var(--space-sm) var(--space-md);
+      border-top: var(--border-soft);
+      vertical-align: top;
+    }
+
+    /* Checklist */
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background-color: var(--surface-container-high);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+      margin: var(--space-sm) 0;
+    }
+    .progress-fill {
+      height: 100%;
+      background-color: var(--primary);
+      border-radius: var(--rounded-full);
+      width: 0%;
+      transition: width var(--dur-long) var(--ease-out);
+    }
+    .checklist-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .check-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      background-color: var(--background);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 52px;
+      border: var(--border-soft);
+      transition: background-color var(--dur-short) var(--ease-in-out);
+    }
+    .check-item.is-checked {
+      background-color: var(--surface-container);
+      opacity: 0.85;
+    }
+    .check-label {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-md);
+      flex: 1 1 auto;
+      cursor: pointer;
+      padding: var(--space-xs) 0;
+    }
+    .check-box {
+      width: 22px;
+      height: 22px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .check-text-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .check-title {
+      font-weight: 700;
+      line-height: 1.4;
+    }
+    .check-item.is-checked .check-title {
+      text-decoration: line-through;
+    }
+    .check-note {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+    .del-item-btn {
+      appearance: none;
+      border: 0;
+      background-color: transparent;
+      color: var(--error);
+      min-width: 44px;
+      min-height: 44px;
+      border-radius: var(--rounded);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .del-item-btn:hover { background-color: var(--error-container); }
+
+    /* Bottom Pager & Footer */
+    .section-pager {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding-top: var(--space-md);
+      border-top: var(--border-soft);
+    }
+    .inline-status {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--primary);
+      min-height: 1.4em;
+    }
+    .inline-status.is-error { color: var(--error); }
+    .site-footer {
+      border-top: var(--border-soft);
+      padding-top: var(--space-md);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    /* 園區影像導覽 */
+    .park-gallery {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      grid-auto-rows: 11rem;
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .park-shot,
+    .park-video {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      margin: 0;
+    }
+    .park-shot { grid-column: span 4; }
+    .park-shot.is-wide { grid-column: span 8; }
+    .park-shot.is-tall { grid-row: span 2; }
+    .park-shot img,
+    .park-video video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    .park-shot figcaption,
+    .park-video figcaption {
+      position: absolute;
+      left: var(--space-sm);
+      right: var(--space-sm);
+      bottom: var(--space-sm);
+      padding: 0.45rem 0.65rem;
+      border-radius: var(--rounded-sm);
+      background: rgb(42 48 43 / 0.78);
+      color: #fff;
+      font-size: 0.8125rem;
+      line-height: 1.35;
+      backdrop-filter: blur(6px);
+    }
+    .park-video { grid-column: span 6; grid-row: span 2; }
+    .park-video video { background: #1f2721; }
+
+    .park-shot,
+    .park-video { cursor: zoom-in; }
+    .park-shot:focus-visible,
+    .park-video:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .park-dialog {
+      width: min(92vw, 1100px);
+      max-height: 92vh;
+      padding: 0;
+      border: 0;
+      border-radius: var(--rounded-lg);
+      background: #171b18;
+      color: #fff;
+      box-shadow: 0 24px 80px rgb(0 0 0 / 0.35);
+      overflow: hidden;
+    }
+    .park-dialog::backdrop { background: rgb(20 24 21 / 0.82); }
+    .park-dialog-shell { position: relative; display: grid; }
+    .park-dialog-content {
+      display: grid;
+      place-items: center;
+      min-height: 220px;
+      max-height: calc(92vh - 54px);
+      background: #171b18;
+    }
+    .park-dialog-content img,
+    .park-dialog-content video {
+      display: block;
+      width: 100%;
+      max-height: calc(92vh - 54px);
+      object-fit: contain;
+      background: #171b18;
+    }
+    .park-dialog-content video { height: auto; }
+    .park-dialog-bar {
+      min-height: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      padding: var(--space-sm) var(--space-md);
+      background: #232923;
+      border-top: 1px solid rgb(255 255 255 / 0.12);
+    }
+    .park-dialog-title { font-size: 0.875rem; }
+    .park-dialog-close {
+      flex: 0 0 auto;
+      width: 36px;
+      height: 36px;
+      border: 0;
+      border-radius: var(--rounded-full);
+      background: rgb(255 255 255 / 0.12);
+      color: #fff;
+      cursor: pointer;
+      display: inline-grid;
+      place-items: center;
+    }
+    .park-dialog-close:hover { background: rgb(255 255 255 / 0.22); }
+
+    /* Responsive adaptations */
+    @media (max-width: 820px) {
+      .asymmetric-grid { grid-template-columns: minmax(0, 1fr); }
+      .season-cells { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .guide-image-grid { grid-template-columns: minmax(0, 1fr); }
+      .hide-seek-step-grid { grid-template-columns: minmax(0, 1fr); }
+      .hide-seek-example-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hide-seek-area-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .park-shot { grid-column: span 6; }
+      .park-shot.is-wide { grid-column: span 12; }
+      .park-shot.is-tall { grid-row: span 1; }
+      .park-video { grid-column: span 12; }
+    }
+    @media (max-width: 640px) {
+      .page-grid { padding: var(--space-md); gap: var(--space-md); }
+      .tab-nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .tab-btn:last-child { grid-column: span 2; }
+      .season-cells { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .timeline-item { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+      .card { padding: var(--space-md); }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <header class="hero-header">
+      <div class="hero-meta-row">
+        <span class="pill-tag"><i class="ti ti-trees" aria-hidden="true"></i> 2026 無間國內歲末員工旅遊</span>
+        <span class="pill-tag is-green"><i class="ti ti-calendar-event" aria-hidden="true"></i> 12/19（六）– 12/20（日）苗栗兩天一夜</span>
+      </div>
+      <h1>有里有我，暖暖過聖誕</h1>
+      <p class="muted">無間科技股份有限公司行前導覽手冊。彙整三站交通停車、天空之城座位與個人餐點、有里日子聖誕活動、花露農場午餐及互動行前備忘清單。</p>
+    </header>
+
+    <!-- 5-Page Tab Navigation -->
+    <nav class="tab-nav" role="tablist" aria-label="員工旅遊行前手冊分頁">
+      <button type="button" class="tab-btn is-active" id="tab-btn-0" role="tab" aria-selected="true" aria-controls="panel-0" onclick="switchTab(0)">
+        <span class="tab-num">A</span>
+        <span class="tab-title">活動概述</span>
+      </button>
+      <button type="button" class="tab-btn" id="tab-btn-1" role="tab" aria-selected="false" aria-controls="panel-1" onclick="switchTab(1)">
+        <span class="tab-num">B</span>
+        <span class="tab-title">天空之城午餐</span>
+      </button>
+      <button type="button" class="tab-btn" id="tab-btn-2" role="tab" aria-selected="false" aria-controls="panel-2" onclick="switchTab(2)">
+        <span class="tab-num">C</span>
+        <span class="tab-title">有里日子園區</span>
+      </button>
+      <button type="button" class="tab-btn" id="tab-btn-3" role="tab" aria-selected="false" aria-controls="panel-3" onclick="switchTab(3)">
+        <span class="tab-num">D</span>
+        <span class="tab-title">花露農場午餐</span>
+      </button>
+      <button type="button" class="tab-btn" id="tab-btn-4" role="tab" aria-selected="false" aria-controls="panel-4" onclick="switchTab(4)">
+        <span class="tab-num">E</span>
+        <span class="tab-title">行前清單提醒</span>
+      </button>
+    </nav>
+
+    <main>
+      <!-- =========================================================
+           PAGE 00: 兩天一夜活動概述
+           ========================================================= -->
+      <section id="panel-0" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-btn-0">
+        <div class="card is-leaf-highlight">
+          <p class="kicker"><i class="ti ti-sparkles" aria-hidden="true"></i> 旅程總覽與快速行動</p>
+          <h2>把冬天的山林與笑聲，留在今年十二月</h2>
+          <p>本次員工旅遊橫跨苗栗大湖、卓蘭山林與花園景區，共計 40 位同仁及眷屬貴賓同行。第一天上午 11:30 於天空之城集合享用古堡午餐，午後入住「有里日子」度過聖誕火烤與特質卡交換禮物之夜，翌日 11:00 退房後前往「花露農場」花園聚餐。</p>
+          <div class="metric-grid" style="margin-top: var(--space-md);">
+            <div class="metric-tile">
+              <div class="mono-code muted">首站集合</div>
+              <div class="metric-val">12/19 11:30</div>
+              <div class="muted" style="font-size: 0.8125rem;">天空之城（12:00 用餐）</div>
+            </div>
+            <div class="metric-tile">
+              <div class="mono-code muted">同行人數</div>
+              <div class="metric-val">40 人</div>
+              <div class="muted" style="font-size: 0.8125rem;">古堡餐廳 A1–A10 共 10 桌</div>
+            </div>
+            <div class="metric-tile">
+              <div class="mono-code muted">我的座位</div>
+              <div class="metric-val" id="overview-my-seat">尚未綁定</div>
+              <div class="muted" style="font-size: 0.8125rem;" id="overview-my-meal">前往 01 查詢並釘選姓名</div>
+            </div>
+            <div class="metric-tile">
+              <div class="mono-code muted">行前清單</div>
+              <div class="metric-val" id="overview-pack-progress">0 / 18</div>
+              <div class="muted" style="font-size: 0.8125rem;">前往 04 勾選準備物品</div>
+            </div>
+          </div>
+          <div class="chip-row" style="margin-top: var(--space-md);">
+            <button type="button" class="btn btn-primary" onclick="switchTab(1)"><i class="ti ti-search" aria-hidden="true"></i> 查詢我的座位與餐點</button>
+            <button type="button" class="btn btn-secondary" onclick="switchTab(4)"><i class="ti ti-checklist" aria-hidden="true"></i> 檢查行前攜帶清單</button>
+          </div>
+        </div>
+
+        <!-- Almanac 2-Day Rhythm Strip -->
+        <div class="season-strip" aria-label="兩天一夜行程節奏條">
+          <div class="season-strip-head">
+            <span class="mono-code muted">TRIP RHYTHM｜兩天一夜 6 大關鍵時段（點擊跳轉詳情）</span>
+            <span class="pill-tag">12/19 – 12/20</span>
+          </div>
+          <div class="season-cells">
+            <button type="button" class="season-cell-btn is-prep" onclick="switchTab(1)">
+              <span class="cell-time">D1 11:30</span>
+              <span class="cell-name">天空之城午餐</span>
+            </button>
+            <button type="button" class="season-cell-btn" onclick="switchTab(2)">
+              <span class="cell-time">D1 下午</span>
+              <span class="cell-name">入住・有里日子・塗鴉躲貓貓</span>
+            </button>
+            <button type="button" class="season-cell-btn is-peak" onclick="switchTab(2)">
+              <span class="cell-time">D1 晚間</span>
+              <span class="cell-name">火鍋BBQ烤肉・聖誕交換禮物</span>
+            </button>
+            <button type="button" class="season-cell-btn" onclick="switchTab(2)">
+              <span class="cell-time">D2 09:00</span>
+              <span class="cell-name">早餐・溫室採果</span>
+            </button>
+            <button type="button" class="season-cell-btn is-prep" onclick="switchTab(2)">
+              <span class="cell-time">D2 11:00</span>
+              <span class="cell-name">有里日子退房</span>
+            </button>
+            <button type="button" class="season-cell-btn is-peak" onclick="switchTab(3)">
+              <span class="cell-time">D2 11:30</span>
+              <span class="cell-name">花露農場午餐</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Three Stops -->
+        <div class="card-grid">
+          <article class="card is-interactive">
+            <p class="kicker">12/19（六）第一站</p>
+            <h3>天空之城｜離天空最近的那一餐</h3>
+            <p>古堡午餐 × 園區散步。11:30 集合、12:00 用餐。停至第二停車場往下步行即達天堂古堡餐廳。</p>
+            <p class="muted" style="font-size: 0.875rem;">地址：苗栗縣大湖鄉新開村十份 33 號</p>
+            <button type="button" class="btn btn-secondary" style="margin-top: var(--space-sm); width: 100%;" onclick="switchTab(1)">查看停車與座位表</button>
+          </article>
+          <article class="card is-interactive">
+            <p class="kicker">12/19（六）第二站</p>
+            <h3>有里日子｜今晚，有里過聖誕</h3>
+            <p>帶著家人一起過節。字母 DIY 暖場、塗鴉躲貓貓遊戲、聖誕火烤盛宴、老闆加菜、篝火微醺與特質卡交換禮物。</p>
+            <p class="muted" style="font-size: 0.875rem;">導航搜尋：「有里日子 Ü-Living」</p>
+            <button type="button" class="btn btn-secondary" style="margin-top: var(--space-sm); width: 100%;" onclick="switchTab(2)">查看園區活動與規則</button>
+          </article>
+          <article class="card is-interactive">
+            <p class="kicker">12/20（日）第三站</p>
+            <h3>花露農場｜把午餐約在花園裡</h3>
+            <p>花園聚餐 × 農場漫遊。11:00 有里日子退房後前往，11:30 集合、12:00 準時於花園用餐。</p>
+            <p class="muted" style="font-size: 0.875rem;">地址：苗栗縣卓蘭鎮西坪里 43-3 號</p>
+            <button type="button" class="btn btn-secondary" style="margin-top: var(--space-sm); width: 100%;" onclick="switchTab(3)">查看花露集合資訊</button>
+          </article>
+        </div>
+
+        <!-- Detailed Day 1 & Day 2 Schedule -->
+        <div class="asymmetric-grid">
+          <div class="card">
+            <p class="kicker">DAY 01｜12 月 19 日（星期六）</p>
+            <h2>第一天完整流程</h2>
+            <ul class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-time">11:30 集合<br>12:00 用餐</span>
+                <div>
+                  <strong>天空之城景觀餐廳（天堂古堡）</strong>
+                  <p class="muted">門口報「無間科技股份有限公司員工旅遊」免門票、停車清潔費由公司統一支付。停第二停車場步行往下用餐。</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-time">下午時段</span>
+                <div>
+                  <strong>有里日子｜辦理入住・字母 DIY</strong>
+                  <p class="muted">悠哉入住熟悉環境、享用點心、自由參加字母 DIY 暖場，接著準備一起玩「塗鴉躲貓貓時間」！</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-time">晚間盛宴</span>
+                <div>
+                  <strong>聖誕火烤盛宴 × 聖誕交換禮物</strong>
+                  <p class="muted">篝火燃燒、老闆加菜、微醺小酌，搭配「特質卡」聖誕交換禮物與推理頒獎。園區備有舒適森林盥洗環境。</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card is-warm-band">
+            <p class="kicker">DAY 02｜12 月 20 日（星期日）</p>
+            <h2>第二天完整流程</h2>
+            <ul class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-time">09:00</span>
+                <div>
+                  <strong>活力早餐 ＋ 晨光活動</strong>
+                  <p class="muted">用溫室採果，享受冬日晨光與森林氛圍。</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-time">11:00</span>
+                <div>
+                  <strong>辦理退房</strong>
+                  <p class="muted">退房時請檢查隨身物品、充電線及冰箱內冰存物。</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-time">11:30 集合<br>12:00 用餐</span>
+                <div>
+                  <strong>花露農場午餐饗宴</strong>
+                  <p class="muted">花園聚餐 × 農場漫遊，餐後自由拍照逛園，快樂賦歸。</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section-pager">
+          <span></span>
+          <button type="button" class="btn btn-primary" onclick="switchTab(1)">下一頁：01 天空之城午餐 <i class="ti ti-arrow-right" aria-hidden="true"></i></button>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           PAGE 01: Day 1 天空之城 中午用餐資訊
+           ========================================================= -->
+      <section id="panel-1" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-1">
+        <!-- Pinned My Seat Card (Leaf Highlight) -->
+        <div class="card is-leaf-highlight" id="my-seat-card">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: var(--space-sm);">
+            <div>
+              <p class="kicker"><i class="ti ti-armchair" aria-hidden="true"></i> 個人座位與餐點快速卡</p>
+              <h2 id="my-seat-title">尚未選擇您的姓名</h2>
+            </div>
+            <button type="button" class="btn btn-secondary" id="clear-my-seat-btn" style="display: none;" onclick="clearMySeat()">清除綁定</button>
+          </div>
+          <p id="my-seat-desc">在下方輸入姓名搜尋，點擊卡片上的「設為我的座位」，即可將您的桌次、同桌夥伴、主餐與飲料客製（冰塊／甜度）釘選在這裡。</p>
+        </div>
+
+        <!-- Parking & Entry Notice + Schematic SVG -->
+        <div class="asymmetric-grid">
+          <div class="card is-warning-band">
+            <p class="kicker"><i class="ti ti-car" aria-hidden="true"></i> 最新入園與停車規範（已更新）</p>
+            <h3>報公司名稱免門票，停車費公司吸收</h3>
+            <ul style="margin: var(--space-sm) 0 0 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: var(--space-xs);">
+              <li><strong>集合時間</strong>：12/19（六）11:30 集合 ／ 12:00 準時用餐</li>
+              <li><strong>導航地址</strong>：苗栗縣大湖鄉新開村十份 33 號（天空之城景觀餐廳）</li>
+              <li><strong>導航地址</strong>：<a class="map-link" href="https://maps.app.goo.gl/ur6c3D3n9EFnWg8X9" target="_blank" rel="noopener noreferrer" aria-label="開啟 Google Maps 前往天空之城"><i class="ti ti-map-2" aria-hidden="true"></i> 開啟 Google Maps 導航</a><br><a class="map-link" href="https://maps.app.goo.gl/ur6c3D3n9EFnWg8X9" target="_blank" rel="noopener noreferrer">https://maps.app.goo.gl/ur6c3D3n9EFnWg8X9</a></li>
+              <li><strong>入園通關語</strong>：門口處報公司名稱<strong>「無間科技股份有限公司員工旅遊」</strong>，<strong>免門票入園</strong>，原 50 元清潔費（＝停車費）<strong>統一由公司吸收並支付</strong>（請勿自行支付）。</li>
+              <li><strong>建議停車位置</strong>：車輛請停至<strong>「第二停車場」</strong>，停妥後沿步道<strong>往下步行</strong>即達「天堂古堡」用餐餐廳。</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <p class="kicker">動線索引示意（依索引圖繪製）</p>
+            <h3>第二停車場 → 天堂古堡步行路線</h3>
+            <figure class="route-diagram-wrap guide-image-item">
+              <img class="guide-image" src="Img/天空之城_路線圖.jpg" alt="天空之城第二停車場至天堂古堡動線示意圖" loading="lazy">
+              <figcaption class="muted" style="margin-top: var(--space-xs); text-align:center;">點擊圖片可放大查看完整路線圖</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div class="card">
+          <p class="kicker">座位與餐點即時查詢（共 40 位）</p>
+          <h2>快速找人、看桌次、核對餐點飲料</h2>
+          <div class="form-row" style="margin-top: var(--space-sm);">
+            <div class="field-group">
+              <label class="field-label" for="diner-search-input">搜尋姓名、關係或飲料（例：羅凱鳴、兒童餐、洛神）</label>
+              <input type="text" id="diner-search-input" class="text-input" placeholder="輸入關鍵字即時篩選…" oninput="onDinerSearchInput(this.value)">
+            </div>
+            <div class="field-group" style="max-width: 240px;">
+              <label class="field-label" for="meal-filter-select">依主餐篩選</label>
+              <select id="meal-filter-select" class="select-input" onchange="onMealFilterChange(this.value)">
+                <option value="ALL">全部主餐（40 份）</option>
+                <option value="A">A. 日式炸豬排（2 份）</option>
+                <option value="B">B. 香料雞腿排（11 份）</option>
+                <option value="C">C. 碳烤牛小排（20 份）</option>
+                <option value="E">E. 鮭魚燉飯（6 份）</option>
+                <option value="KID">兒童餐・義大利麵（1 份）</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-secondary" onclick="resetDinerFilters()">重置篩選</button>
+          </div>
+          <div class="chip-row" style="margin-top: var(--space-md);" id="table-filter-chips" aria-label="桌次快選按鈕">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Interactive 10-Table Floorplan + Diner List -->
+        <div class="asymmetric-grid">
+          <div class="card">
+            <p class="kicker">天堂古堡空間座位圖（點擊桌次篩選）</p>
+            <h3>靠窗側（A5–A1）與靠牆側（A10–A6）</h3>
+            <div class="floorplan-wrap">
+              <div class="floorplan-landmark-row">
+                <span><i class="ti ti-layout-sidebar" aria-hidden="true"></i> 窗戶側（左上角：雕像）</span>
+                <span>牆壁側 <i class="ti ti-border-right" aria-hidden="true"></i></span>
+              </div>
+              <div class="floorplan-grid" id="floorplan-grid">
+                <!-- Populated by JS in exact spatial pairs: A5/A10, A4/A9, A3/A8, A2/A7, A1/A6 -->
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm); flex-wrap: wrap;">
+              <div>
+                <p class="kicker">查詢結果明細</p>
+                <h3 id="diner-result-heading">顯示全部 40 位用餐名單</h3>
+              </div>
+            </div>
+            <div class="diner-grid" id="diner-cards-container" style="margin-top: var(--space-sm);">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Meal & Beverage Total Summary -->
+        <div class="card is-warm-band">
+          <p class="kicker">團體套餐內容與總計核對</p>
+          <h3>古堡團體套餐（主餐附濃湯、主廚沙拉、香蒜麵包、精緻甜點與飲料）</h3>
+          <div class="card-grid" style="margin-top: var(--space-sm);">
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>主餐代號與品項</th>
+                    <th>份數</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>A. 香蒜 Butter 原味大蝦＆日式炸豬排</td><td class="mono-code">2</td></tr>
+                  <tr><td>B. 香蒜 Butter 原味大蝦＆香料雞腿排</td><td class="mono-code">11</td></tr>
+                  <tr><td>C. 香蒜 Butter 原味大蝦＆碳烤牛小排</td><td class="mono-code">20</td></tr>
+                  <tr><td>D. 素食</td><td class="mono-code">0</td></tr>
+                  <tr><td>E. 鮭魚燉飯</td><td class="mono-code">6</td></tr>
+                  <tr><td>兒童餐 - 義大利麵（主食有雞腿排）</td><td class="mono-code">1</td></tr>
+                  <tr><td><strong>總計</strong></td><td class="mono-code"><strong>40</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>附餐飲料（含冰度甜度）</th>
+                    <th>杯數</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>冰黑咖啡｜少冰無糖</td><td class="mono-code">8</td></tr>
+                  <tr><td>冰特調咖啡｜完全去冰半糖</td><td class="mono-code">1</td></tr>
+                  <tr><td>熱咖啡｜無糖</td><td class="mono-code">3</td></tr>
+                  <tr><td>冰洛神花茶｜少冰半糖 / 完全去冰半糖</td><td class="mono-code">6 / 3</td></tr>
+                  <tr><td>熱花茶｜無糖</td><td class="mono-code">2</td></tr>
+                  <tr><td>水果醋｜少冰半糖 / 完全去冰半糖</td><td class="mono-code">2 / 4</td></tr>
+                  <tr><td>冰紅茶｜少冰半糖 / 完全去冰半糖</td><td class="mono-code">4 / 3</td></tr>
+                  <tr><td>熱紅茶｜無糖</td><td class="mono-code">4</td></tr>
+                  <tr><td><strong>總計</strong></td><td class="mono-code"><strong>40</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-pager">
+          <button type="button" class="btn btn-secondary" onclick="switchTab(0)"><i class="ti ti-arrow-left" aria-hidden="true"></i> 上一頁：00 活動概述</button>
+          <button type="button" class="btn btn-primary" onclick="switchTab(2)">下一頁：02 有里日子園區 <i class="ti ti-arrow-right" aria-hidden="true"></i></button>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           PAGE 02: Day 1 有里日子園區
+           ========================================================= -->
+      <section id="panel-2" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-2">
+        <!-- Gift Exchange Featured Card -->
+        <div class="card is-leaf-highlight">
+          <p class="kicker"><i class="ti ti-gift" aria-hidden="true"></i> 聖誕夜重頭戲｜特質卡交換禮物</p>
+          <h2>你夠認識你自己？還是同事比你更了解你自己？</h2>
+          <div class="card-grid" style="margin-top: var(--space-md);">
+            <div class="metric-tile">
+              <div class="mono-code" style="color: var(--tertiary);">STEP 01｜抽卡選禮</div>
+              <h3 style="margin-top: var(--space-xs);">隨機抽取特質卡</h3>
+              <p class="muted" style="font-size: 0.875rem;">為那個「未知的他／她」腦力激盪，挑選你認為最符合該特質的專屬禮物。</p>
+            </div>
+            <div class="metric-tile">
+              <div class="mono-code" style="color: var(--tertiary);">STEP 02｜上台分享</div>
+              <h3 style="margin-top: var(--space-xs);">展示與祝福時刻</h3>
+              <p class="muted" style="font-size: 0.875rem;">依序上場展示為這張特質卡挑選的禮物，並簡單分享挑選的想法與聖誕祝福。</p>
+            </div>
+            <div class="metric-tile">
+              <div class="mono-code" style="color: var(--tertiary);">STEP 03｜推理頒獎</div>
+              <h3 style="margin-top: var(--space-xs);">特質推理與頒獎</h3>
+              <p class="muted" style="font-size: 0.875rem;">共同推理這份特質究竟指向誰，揭曉答案並進行頒獎！</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Arrival, Navigation & Rules -->
+        <div class="asymmetric-grid">
+          <div class="card">
+            <p class="kicker"><i class="ti ti-map-pin" aria-hidden="true"></i> 園區位置與交通導航</p>
+            <h2>前往有里日子 Ü-Living</h2>
+            <p>第一天於天空之城午餐散步後，下午驅車前往第二站「有里日子」辦理入住。</p>
+            <ul style="margin: var(--space-sm) 0 0 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: var(--space-xs);">
+              <li><strong>官方社群參考</strong>：IG 搜尋 <strong>「有里日子 Ü-Living」</strong></li>
+              <li><strong>導航地址</strong>：<a class="map-link" href="https://maps.app.goo.gl/Dz2Shm7tpjiGCksL8" target="_blank" rel="noopener noreferrer" aria-label="開啟 Google Maps 前往有里日子"><i class="ti ti-map-2" aria-hidden="true"></i> 開啟 Google Maps 導航</a><br><a class="map-link" href="https://maps.app.goo.gl/Dz2Shm7tpjiGCksL8" target="_blank" rel="noopener noreferrer">https://maps.app.goo.gl/Dz2Shm7tpjiGCksL8</a></li>
+              <li><strong>路線指引</strong>：出發前請搭配行前群組圖檔《有里日子_交通指引路線》行駛山區道路，切勿過度依賴小路捷徑。</li>
+              <li><strong>退房時間</strong>：翌日 12/20（日）<strong>11:00 退房</strong>  後前往花露農場。</li>
+            </ul>
+          </div>
+
+          <div class="card is-warning-band">
+            <p class="kicker"><i class="ti ti-shield-check" aria-hidden="true"></i> 入場小約定與營區安全</p>
+            <h3>維持森林露營品質的共同公約</h3>
+            <ul style="margin: var(--space-sm) 0 0 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: var(--space-xs);">
+              <li><strong>用電安全規範</strong>：嚴禁攜帶吹風機、電暖器、電磁爐等<strong>高功率電器</strong>，避免造成園區跳電。</li>
+              <li><strong>入園與環境</strong>：進場時請配合工作人員核對報到與《有里日子_入場小約定》規範，共同愛惜林間草木與帳篷設備。</li>
+              <li><strong>飲水與冷藏</strong>：園區設有飲水機及共用冰箱，建議攜帶環保水壺，冰存物品請做好標記。</li>
+              <li><strong>山區防蚊保暖</strong>：林間與晚間篝火旁溫差大且有蚊蟲，請準備保暖衣物與防蚊液。</li>
+            </ul>
+            <div class="guide-image-grid" aria-label="有里日子入場小約定圖片">
+              <figure class="guide-image-item">
+                <img class="guide-image" src="Img/有里日子_入場小約定-1.jpg" alt="有里日子入場小約定一" loading="lazy">
+                <figcaption>入場小約定｜一</figcaption>
+              </figure>
+              <figure class="guide-image-item">
+                <img class="guide-image" src="Img/有里日子_入場小約定-2.jpg" alt="有里日子入場小約定二" loading="lazy">
+                <figcaption>入場小約定｜二</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- 園區介紹 -->
+        <div class="card">
+          <p class="kicker"><i class="ti ti-trees" aria-hidden="true"></i> 園區介紹｜先認識營區與住宿環境</p>
+          <h2>有里日子 Ü-Living 園區導覽</h2>
+          <p class="muted">依園區提供的現場介紹了解區域配置、公共設施與活動空間，入住後可更快找到休憩、盥洗及活動所在位置。</p>
+          <figure class="guide-image-item" style="margin: var(--space-md) 0 0 0;">
+            <img class="guide-image" src="Img/有里日子_園區介紹.jpg" alt="有里日子園區介紹圖" loading="lazy">
+            <figcaption class="muted" style="margin-top: var(--space-xs); text-align: center;">點擊圖片可放大查看園區介紹</figcaption>
+          </figure>
+        </div>
+
+        <!-- Park Zones & Activities -->
+        <div class="card">
+          <p class="kicker">場區空間與兩日體驗</p>
+          <h2>從午後暖場到翌日晨光</h2>
+          <div class="card-grid" style="margin-top: var(--space-md);">
+            <div class="diner-card">
+              <span class="pill-tag"><i class="ti ti-palette" aria-hidden="true"></i> 入住暖場</span>
+              <h3>字母 DIY 與點心時光</h3>
+              <p class="muted">抵達後先悠哉入住、熟悉帳篷與園區環境，享用點心並自由參加手作字母 DIY。</p>
+            </div>
+            <div class="diner-card">
+              <span class="pill-tag"><i class="ti ti-flame" aria-hidden="true"></i> 聖誕晚餐</span>
+              <h3>聖誕火烤盛宴・老闆加菜</h3>
+              <p class="muted">夜幕低垂、篝火燃燒，大夥圍坐享用豐盛火烤晚餐、老闆加菜與微醺小酌。</p>
+            </div>
+            <div class="diner-card">
+              <span class="pill-tag is-green"><i class="ti ti-droplet" aria-hidden="true"></i> 森林沐浴</span>
+              <h3>園區內舒適盥洗環境</h3>
+              <p class="muted">在森林裡依然能享受舒適的沐浴時光，徹底洗去疲憊，換上最放鬆的姿態迎接夜晚（建議自備慣用個人盥洗用品）。</p>
+            </div>
+            <div class="diner-card">
+              <span class="pill-tag"><i class="ti ti-sun" aria-hidden="true"></i> Day 2｜09:00</span>
+              <h3>活力早餐 ＋ 溫室採果</h3>
+              <p class="muted">第二天早上 09:00 享用活力早餐，並參與晨光活動（溫室採果），11:00 退房。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 園區影像導覽：照片與短片 -->
+        <div class="card">
+          <p class="kicker"><i class="ti ti-photo-film" aria-hidden="true"></i> 園區影像導覽｜實景一次看懂</p>
+          <h2>走進有里日子，先看一眼森林裡的每個角落</h2>
+          <p class="muted">以下彙整園區林間景致、遊樂設施、活動舞台與公共設施，方便出發前確認活動空間與攜帶需求。</p>
+
+          <div class="park-gallery" aria-label="有里日子園區照片與影片導覽">
+            <figure class="park-shot is-wide is-tall">
+              <img src="Img/C區_遠景.jpg" alt="有里日子園區C區遠景" loading="lazy">
+              <figcaption>C 區｜遠望營區與山林全景</figcaption>
+            </figure>
+            <figure class="park-shot">
+              <img src="Img/C區_遊樂區.jpg" alt="有里日子園區兒童遊樂區" loading="lazy">
+              <figcaption>C 區｜戶外遊樂與孩童空間</figcaption>
+            </figure>
+
+            <figure class="park-shot">
+              <img src="Img/D區_舞台一景.jpg" alt="有里日子園區D區活動舞台" loading="lazy">
+              <figcaption>D 區｜聖誕活動舞台</figcaption>
+            </figure>
+            <figure class="park-shot">
+              <img src="Img/C區_宮廷帳一景.jpg" alt="有里日子園區宮廷帳篷" loading="lazy">
+              <figcaption>C 區｜帳篷與休憩場域</figcaption>
+            </figure>
+            <figure class="park-shot">
+              <img src="Img/C區_稻穀沙坑.jpg" alt="有里日子園區稻穀沙坑" loading="lazy">
+              <figcaption>C 區｜稻穀沙坑互動</figcaption>
+            </figure>
+            <figure class="park-shot">
+              <img src="Img/D區_飲水機_冰箱冷凍庫02.jpg" alt="園區公共飲水與冰箱設備" loading="lazy">
+              <figcaption>D 區｜飲水機與冰箱冷凍庫</figcaption>
+            </figure>
+            <figure class="park-shot is-wide">
+              <img src="Img/E區_往DCB區遠景.jpg" alt="有里日子園區E區通往D、C、B區遠景" loading="lazy">
+              <figcaption>E 區｜園區動線與 D／C／B 區遠景</figcaption>
+            </figure>
+
+            <figure class="park-video">
+              <video controls preload="metadata" playsinline aria-label="園區景色影片">
+                <source src="Img/C區_景色.mp4" type="video/mp4">
+                您的瀏覽器不支援影片播放。
+              </video>
+              <figcaption>動態導覽｜漫遊園區林間景色</figcaption>
+            </figure>
+            <figure class="park-video">
+              <video controls preload="metadata" playsinline aria-label="B區園區景觀影片">
+                <source src="Img/B區_一景00.mp4" type="video/mp4">
+                您的瀏覽器不支援影片播放。
+              </video>
+              <figcaption>動態導覽｜B 區自然場域一景</figcaption>
+            </figure>
+
+          </div>
+        </div>
+
+        <!-- 塗鴉躲貓貓遊戲介紹 -->
+        <div class="card is-leaf-highlight">
+          <p class="kicker"><i class="ti ti-puzzle" aria-hidden="true"></i> 園區互動遊戲｜創意尋寶挑戰</p>
+          <h2>塗鴉躲貓貓遊戲介紹</h2>
+          <div class="hide-seek-step-grid">
+            <div class="metric-tile">
+              <div class="mono-code" style="color: var(--tertiary);">STEP 1｜27 隻神秘小人物</div>
+              <h3 style="margin-top: var(--space-xs);">認識挑戰角色</h3>
+              <p class="muted">我們準備了各種姿態的造型小人物。</p>
+            </div>
+            <div class="metric-tile">
+              <div class="mono-code" style="color: var(--tertiary);">STEP 2｜創意著色</div>
+              <h3 style="margin-top: var(--space-xs);">賦予小人物生命</h3>
+              <p class="muted">第一階段（約 30 分鐘），各組將發揮創意，為小人物塗鴉上色。</p>
+            </div>
+            <div class="metric-tile">
+              <div class="mono-code" style="color: var(--tertiary);">STEP 3｜完美隱蔽</div>
+              <h3 style="margin-top: var(--space-xs);">考驗觀察與保護色</h3>
+              <p class="muted">著色後，各組需將小人物巧妙地藏匿於指定的營區現場。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="kicker"><i class="ti ti-eye" aria-hidden="true"></i> 藏匿示意｜參考示範，不是唯一答案</p>
+          <h2>不同姿態與巧妙藏身方式</h2>
+          <p class="muted">參考以下示意，設計同組的塗鴉造型與藏匿位置；請遵守營區安全與環境保護規範。</p>
+          <div class="hide-seek-example-grid" aria-label="塗鴉躲貓貓藏匿示意圖片">
+            <figure class="guide-image-item"><img class="guide-image" src="Img/塗鴉躲貓貓示意 (1).jpg" alt="塗鴉躲貓貓藏匿示意一" loading="lazy"><figcaption>藏匿示意 1</figcaption></figure>
+            <figure class="guide-image-item"><img class="guide-image" src="Img/塗鴉躲貓貓示意 (2).jpg" alt="塗鴉躲貓貓藏匿示意二" loading="lazy"><figcaption>藏匿示意 2</figcaption></figure>
+            <figure class="guide-image-item"><img class="guide-image" src="Img/塗鴉躲貓貓示意 (3).jpg" alt="塗鴉躲貓貓藏匿示意三" loading="lazy"><figcaption>藏匿示意 3</figcaption></figure>
+            <figure class="guide-image-item"><img class="guide-image" src="Img/塗鴉躲貓貓示意 (4).jpg" alt="塗鴉躲貓貓藏匿示意四" loading="lazy"><figcaption>藏匿示意 4</figcaption></figure>
+            <figure class="guide-image-item"><img class="guide-image" src="Img/塗鴉躲貓貓示意 (5).jpg" alt="塗鴉躲貓貓藏匿示意五" loading="lazy"><figcaption>藏匿示意 5</figcaption></figure>
+            <figure class="guide-image-item"><img class="guide-image" src="Img/塗鴉躲貓貓示意 (6).jpg" alt="塗鴉躲貓貓藏匿示意六" loading="lazy"><figcaption>藏匿示意 6</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="kicker"><i class="ti ti-map-pin" aria-hidden="true"></i> 指定藏匿區域｜依分區尋找與放置位置</p>
+          <h2>區域一至區域四藏匿說明</h2>
+          <p class="muted">請依所在組別與工作人員指示，將塗鴉小人物藏於各區域可辨識的安全位置，切勿破壞植物、設施或私人物品。</p>
+          <div class="hide-seek-area-grid" aria-label="塗鴉躲貓貓藏匿區域說明">
+            <figure class="guide-image-item"><img class="guide-image" src="Img/塗鴉躲貓貓_區域1.jpg" alt="塗鴉躲貓貓區域一" loading="lazy"><figcaption>藏匿區域 1</figcaption></figure>
+            <figure class="guide-image-item"><img class="guide-image" src="Img/塗鴉躲貓貓_區域2.jpg" alt="塗鴉躲貓貓區域二" loading="lazy"><figcaption>藏匿區域 2</figcaption></figure>
+            <figure class="guide-image-item"><img class="guide-image" src="Img/塗鴉躲貓貓_區域3.jpg" alt="塗鴉躲貓貓區域三" loading="lazy"><figcaption>藏匿區域 3</figcaption></figure>
+            <figure class="guide-image-item"><img class="guide-image" src="Img/塗鴉躲貓貓_區域4.jpg" alt="塗鴉躲貓貓區域四" loading="lazy"><figcaption>藏匿區域 4</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="section-pager">
+          <button type="button" class="btn btn-secondary" onclick="switchTab(1)"><i class="ti ti-arrow-left" aria-hidden="true"></i> 上一頁：01 天空之城午餐</button>
+          <button type="button" class="btn btn-primary" onclick="switchTab(3)">下一頁：03 花露農場午餐 <i class="ti ti-arrow-right" aria-hidden="true"></i></button>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           PAGE 03: Day 2 花露農場 中午用餐
+           ========================================================= -->
+      <section id="panel-3" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-3">
+        <div class="card is-leaf-highlight">
+          <p class="kicker"><i class="ti ti-flower" aria-hidden="true"></i> Day 2｜12/20（日）第三站午餐</p>
+          <h2>花露農場：把午餐約在花園裡</h2>
+          <p>花園聚餐 × 農場漫遊。完成有里日子 09:00 活力早餐與溫室採果、11:00 退房後，前往苗栗卓蘭花露農場享用第二天午餐。</p>
+          <div class="metric-grid" style="margin-top: var(--space-md);">
+            <div class="metric-tile">
+              <div class="mono-code muted">集合時間</div>
+              <div class="metric-val">11:30</div>
+              <div class="muted" style="font-size: 0.8125rem;">12/20（日）餐廳集合</div>
+            </div>
+            <div class="metric-tile">
+              <div class="mono-code muted">用餐時間</div>
+              <div class="metric-val">12:00</div>
+              <div class="muted" style="font-size: 0.8125rem;">花園聚餐開席</div>
+            </div>
+            <div class="metric-tile">
+              <div class="mono-code muted">導航地點</div>
+              <div class="metric-val" style="font-size: 1.25rem;">花露農場</div>
+              <div class="muted" style="font-size: 0.8125rem;">苗栗縣卓蘭鎮西坪里 43-3 號</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="asymmetric-grid">
+          <div class="card">
+            <p class="kicker">Day 2 午前銜接與集合動線</p>
+            <h3>從營區退房到花園餐廳的注意事項</h3>
+            <ul class="timeline-list" style="margin-top: var(--space-sm);">
+              <li class="timeline-item">
+                <span class="timeline-time">09:00 – 11:00</span>
+                <div>
+                  <strong>有里日子｜早餐・溫室採果・退房</strong>
+                  <p class="muted">退房時請確實檢查帳篷、個人行動電源、換洗衣物及共用冰箱內物品。</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-time">11:30 集合</span>
+                <div>
+                  <strong>抵達花露農場（卓蘭鎮西坪里 43-3 號）</strong>
+                  <p class="muted">請依行前資料《花露農場導覽圖》及現場園區指標停妥車輛並步行前往用餐區。</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-time">12:00 用餐</span>
+                <div>
+                  <strong>花園聚餐 × 農場漫遊</strong>
+                  <p class="muted">享用完花園午餐後，可於園區自由散步拍照，為兩天一夜員工旅遊畫下溫暖句點。</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card is-warm-band">
+            <p class="kicker">行前漫遊小貼士</p>
+            <h3>花園午間行程準備</h3>
+            <ul style="margin: var(--space-sm) 0 0 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: var(--space-xs);">
+              <li><strong>分區導覽</strong>：入園後可對照群組提供的《花露農場導覽圖》確認停車場、花園用餐餐廳及洗手間位置。</li>
+              <li><strong>穿著建議</strong>：花露農場包含戶外花園漫遊，建議穿著好走的鞋子並準備防蚊用品與輕便遮陽／防風外套。</li>
+              <li><strong>伴手禮空間</strong>：若有採買農場植物、精油商品或攜帶上午採果收穫，記得預留車廂收納空間。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="kicker"><i class="ti ti-map" aria-hidden="true"></i> 農場園區導覽｜確認停車、餐廳與遊覽動線</p>
+          <h2>花露農場園區導覽圖</h2>
+          <p class="muted">抵達園區後可依導覽圖確認停車位置、花園餐廳、洗手間及主要遊覽空間。</p>
+          <figure class="guide-image-item" style="margin: var(--space-md) 0 0 0;">
+            <img class="guide-image" src="Img/花露農場導覽圖.jpeg" alt="花露農場園區導覽圖" loading="lazy">
+            <figcaption class="muted" style="margin-top: var(--space-xs); text-align: center;">點擊圖片可放大查看完整導覽圖</figcaption>
+          </figure>
+        </div>
+
+        <div class="section-pager">
+          <button type="button" class="btn btn-secondary" onclick="switchTab(2)"><i class="ti ti-arrow-left" aria-hidden="true"></i> 上一頁：02 有里日子園區</button>
+          <button type="button" class="btn btn-primary" onclick="switchTab(4)">下一頁：04 行前清單提醒 <i class="ti ti-arrow-right" aria-hidden="true"></i></button>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           PAGE 04: 行前提醒與個人可攜帶物品清單
+           ========================================================= -->
+      <section id="panel-4" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-4">
+        <!-- Checklist Progress Summary (Leaf Highlight) -->
+        <div class="card is-leaf-highlight">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: var(--space-sm);">
+            <div>
+              <p class="kicker"><i class="ti ti-checklist" aria-hidden="true"></i> 個人打包進度追蹤（自動儲存進度）</p>
+              <h2 id="pack-heading">已準備 0 / 18 項（0%）</h2>
+            </div>
+            <button type="button" class="btn btn-danger" id="reset-pack-btn" onclick="resetPackingList(this)">重置清單</button>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="pack-progress-bar">
+            <div class="progress-fill" id="pack-progress-fill"></div>
+          </div>
+          <p class="muted" id="pack-status-note">逐項勾選已放進行李的物品，也可以在下方新增自己的專屬必備品（如小孩衣物、隱形眼鏡等）。</p>
+        </div>
+
+        <!-- Five Mandatory Pre-trip Reminders -->
+        <div class="card">
+          <p class="kicker">山林露營五大核心注意事項</p>
+          <h2>出發前務必確認的園區與天候規範</h2>
+          <div class="card-grid" style="margin-top: var(--space-md);">
+            <div class="diner-card">
+              <span class="pill-tag"><i class="ti ti-snowflake" aria-hidden="true"></i> 冬季山區保暖</span>
+              <h3>早晚溫差極大・篝火晚宴防寒</h3>
+              <p class="muted">12 月苗栗山區入夜氣溫偏低，建議採用洋蔥式穿搭：發熱衣、刷毛中層、防風羽絨外套、毛帽與暖暖包。</p>
+            </div>
+            <div class="diner-card">
+              <span class="pill-tag is-green"><i class="ti ti-bath" aria-hidden="true"></i> 個人盥洗用品</span>
+              <h3>森林沐浴空間・自備慣用物品</h3>
+              <p class="muted">園區內備有舒適盥洗環境，建議自備個人慣用牙刷牙膏、潔顏保養與換洗貼身衣物。</p>
+            </div>
+            <div class="diner-card">
+              <span class="pill-tag is-green"><i class="ti ti-fridge" aria-hidden="true"></i> 飲水機與冰箱</span>
+              <h3>環保水壺裝水・冷藏標記姓名</h3>
+              <p class="muted">園區備有飲水機與共用冰箱；請自備保溫瓶裝水，若有冰存飲料或食材請標記姓名並於退房帶走。</p>
+            </div>
+            <div class="diner-card">
+              <span class="pill-tag"><i class="ti ti-bug" aria-hidden="true"></i> 山林防蚊防護</span>
+              <h3>林間與溫室採果請防蚊</h3>
+              <p class="muted">有里日子林間、園區、溫室採果與花露農場皆屬戶外自然環境，建議攜帶防蚊液與薄長袖。</p>
+            </div>
+            <div class="diner-card" style="border-color: var(--error);">
+              <span class="pill-tag is-alert"><i class="ti ti-plug-off" aria-hidden="true"></i> 禁止高功率電器</span>
+              <h3>嚴禁攜帶高瓦數加熱或吹風電器</h3>
+              <p class="muted">為維護營區供電安全避免跳電，<strong>禁止攜帶吹風機、電暖器、電熱毯、快煮壺、電磁爐等高功率電器</strong>。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Checklist + Add Custom Item -->
+        <div class="card">
+          <p class="kicker">互動式可勾選清單</p>
+          <h2>個人攜帶物品清單</h2>
+
+          <form class="form-row" style="margin-top: var(--space-sm);" onsubmit="addCustomPackItem(event)">
+            <div class="field-group">
+              <label class="field-label" for="custom-item-input">新增個人攜帶物品</label>
+              <input type="text" id="custom-item-input" class="text-input" placeholder="例如：備用隱形眼鏡、兒童奶瓶…">
+            </div>
+            <div class="field-group" style="max-width: 200px;">
+              <label class="field-label" for="custom-cat-select">物品分類</label>
+              <select id="custom-cat-select" class="select-input">
+                <option value="保暖穿搭">保暖穿搭</option>
+                <option value="盥洗與生活">盥洗與生活</option>
+                <option value="活動與證件">活動與證件</option>
+                <option value="安全確認">安全確認</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary"><i class="ti ti-plus" aria-hidden="true"></i> 新增項目</button>
+          </form>
+          <div id="custom-form-msg" class="inline-status" aria-live="polite" style="margin-top: var(--space-xs);"></div>
+
+          <div class="chip-row" style="margin-top: var(--space-md);" id="pack-filter-chips">
+            <!-- Populated by JS -->
+          </div>
+
+          <ul class="checklist-list" id="checklist-container" style="margin-top: var(--space-md);">
+            <!-- Populated by JS -->
+          </ul>
+        </div>
+
+        <div class="section-pager">
+          <button type="button" class="btn btn-secondary" onclick="switchTab(3)"><i class="ti ti-arrow-left" aria-hidden="true"></i> 上一頁：03 花露農場午餐</button>
+          <button type="button" class="btn btn-secondary" onclick="switchTab(0)">回到首頁：00 活動概述 <i class="ti ti-home" aria-hidden="true"></i></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>資料來源：1117 公告《有里有你・暖暖過聖誕》、1219 天空之城索引圖與座位表、有里日子及花露農場行前資料</span>
+      <span>無間科技股份有限公司｜2026 國內員工旅遊行前指南</span>
+    </footer>
+  </div>
+
+  <dialog id="park-media-dialog" class="park-dialog" aria-labelledby="park-dialog-title">
+    <div class="park-dialog-shell">
+      <div id="park-dialog-content" class="park-dialog-content"></div>
+      <div class="park-dialog-bar">
+        <span id="park-dialog-title" class="park-dialog-title"></span>
+        <button type="button" id="park-dialog-close" class="park-dialog-close" aria-label="關閉照片或影片">
+          <i class="ti ti-x" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <api-shim></api-shim>
+  <script>
+    // =========================================================================
+    // GROUNDED DATA FROM SOURCES (Zero invented facts)
+    // =========================================================================
+    const DINERS = [
+      { id: 1, table: `A5`, side: `window`, role: `老闆`, name: `羅凱鳴`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰黑咖啡｜少冰無糖` },
+      { id: 2, table: `A5`, side: `window`, role: `老闆眷屬1`, name: `黃伶倫`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `水果醋｜完全去冰半糖` },
+      { id: 3, table: `A5`, side: `window`, role: `老闆眷屬2`, name: `羅宣昂`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `水果醋｜少冰半糖` },
+      { id: 4, table: `A5`, side: `window`, role: `老闆眷屬3`, name: `羅宣荷`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰洛神花茶｜完全去冰半糖` },
+
+      { id: 5, table: `A10`, side: `wall`, role: `老闆`, name: `林宗翰`, mealCode: `A`, meal: `A. 香蒜 Butter 原味大蝦＆日式炸豬排`, drink: `冰紅茶｜完全去冰半糖` },
+      { id: 6, table: `A10`, side: `wall`, role: `老闆眷屬`, name: `陳寵惠`, mealCode: `B`, meal: `B. 香蒜 Butter 原味大蝦＆香料雞腿排`, drink: `熱咖啡｜無糖` },
+      { id: 7, table: `A10`, side: `wall`, role: `貴賓`, name: `江永豐 Jason哥`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `熱咖啡｜無糖` },
+      { id: 8, table: `A10`, side: `wall`, role: `貴賓眷屬`, name: `陳繼明 (Jason哥朋友)`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰洛神花茶｜少冰半糖` },
+
+      { id: 9, table: `A4`, side: `window`, role: `協理`, name: `王貞文`, mealCode: `B`, meal: `B. 香蒜 Butter 原味大蝦＆香料雞腿排`, drink: `冰黑咖啡｜少冰無糖` },
+      { id: 10, table: `A4`, side: `window`, role: `協理眷屬1`, name: `林煒宸`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰紅茶｜少冰半糖` },
+      { id: 11, table: `A4`, side: `window`, role: `協理眷屬2`, name: `林牧言`, mealCode: `E`, meal: `E. 鮭魚燉飯`, drink: `冰紅茶｜少冰半糖` },
+      { id: 12, table: `A4`, side: `window`, role: `員工`, name: `曾敬茹`, mealCode: `E`, meal: `E. 鮭魚燉飯`, drink: `水果醋｜少冰半糖` },
+
+      { id: 13, table: `A9`, side: `wall`, role: `協理`, name: `鄭純娟`, mealCode: `B`, meal: `B. 香蒜 Butter 原味大蝦＆香料雞腿排`, drink: `熱紅茶｜無糖` },
+      { id: 14, table: `A9`, side: `wall`, role: `協理眷屬`, name: `黃泰源`, mealCode: `E`, meal: `E. 鮭魚燉飯`, drink: `熱咖啡｜無糖` },
+      { id: 15, table: `A9`, side: `wall`, role: `員工`, name: `羅文駿`, mealCode: `B`, meal: `B. 香蒜 Butter 原味大蝦＆香料雞腿排`, drink: `熱紅茶｜無糖` },
+      { id: 16, table: `A9`, side: `wall`, role: `員工`, name: `陳思輯`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰洛神花茶｜完全去冰半糖` },
+
+      { id: 17, table: `A3`, side: `window`, role: `主任`, name: `陳國華`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰黑咖啡｜少冰無糖` },
+      { id: 18, table: `A3`, side: `window`, role: `主任眷屬1`, name: `李嘉芳`, mealCode: `B`, meal: `B. 香蒜 Butter 原味大蝦＆香料雞腿排`, drink: `冰紅茶｜少冰半糖` },
+      { id: 19, table: `A3`, side: `window`, role: `主任眷屬2`, name: `陳霆蔚 (3歲小孩)`, mealCode: `KID`, meal: `兒童餐 - 義大利麵 主食有雞腿排`, drink: `冰紅茶｜少冰半糖` },
+      { id: 20, table: `A3`, side: `window`, role: `員工`, name: `王博凱`, mealCode: `B`, meal: `B. 香蒜 Butter 原味大蝦＆香料雞腿排`, drink: `水果醋｜完全去冰半糖` },
+
+      { id: 21, table: `A8`, side: `wall`, role: `員工`, name: `周瑾蔓`, mealCode: `B`, meal: `B. 香蒜 Butter 原味大蝦＆香料雞腿排`, drink: `熱紅茶｜無糖` },
+      { id: 22, table: `A8`, side: `wall`, role: `員工眷屬1`, name: `陳炯銘`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰洛神花茶｜少冰半糖` },
+      { id: 23, table: `A8`, side: `wall`, role: `員工眷屬2`, name: `陳宥禎`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰洛神花茶｜少冰半糖` },
+      { id: 24, table: `A8`, side: `wall`, role: `員工眷屬3`, name: `陳宥瑄`, mealCode: `A`, meal: `A. 香蒜 Butter 原味大蝦＆日式炸豬排`, drink: `冰洛神花茶｜少冰半糖` },
+
+      { id: 25, table: `A2`, side: `window`, role: `員工`, name: `詹慧馨`, mealCode: `B`, meal: `B. 香蒜 Butter 原味大蝦＆香料雞腿排`, drink: `冰洛神花茶｜少冰半糖` },
+      { id: 26, table: `A2`, side: `window`, role: `員工眷屬`, name: `陳盈全`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `熱花茶｜無糖` },
+      { id: 27, table: `A2`, side: `window`, role: `員工`, name: `許亦柔`, mealCode: `B`, meal: `B. 香蒜 Butter 原味大蝦＆香料雞腿排`, drink: `水果醋｜完全去冰半糖` },
+      { id: 28, table: `A2`, side: `window`, role: `員工眷屬`, name: `鄭善仁`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰黑咖啡｜少冰無糖` },
+
+      { id: 29, table: `A7`, side: `wall`, role: `員工`, name: `林晉模`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰特調咖啡｜完全去冰半糖` },
+      { id: 30, table: `A7`, side: `wall`, role: `員工眷屬1`, name: `張秀英`, mealCode: `B`, meal: `B. 香蒜 Butter 原味大蝦＆香料雞腿排`, drink: `冰黑咖啡｜少冰無糖` },
+      { id: 31, table: `A7`, side: `wall`, role: `員工`, name: `陳智化`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `水果醋｜完全去冰半糖` },
+      { id: 32, table: `A7`, side: `wall`, role: `員工`, name: `洪千雅`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰洛神花茶｜少冰半糖` },
+
+      { id: 33, table: `A1`, side: `window`, role: `員工`, name: `蕭妘庭`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰洛神花茶｜完全去冰半糖` },
+      { id: 34, table: `A1`, side: `window`, role: `員工`, name: `蔡佩吟`, mealCode: `E`, meal: `E. 鮭魚燉飯`, drink: `熱花茶｜無糖` },
+      { id: 35, table: `A1`, side: `window`, role: `員工`, name: `劉于瑄`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰紅茶｜完全去冰半糖` },
+      { id: 36, table: `A1`, side: `window`, role: `員工`, name: `張廷萱`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰紅茶｜完全去冰半糖` },
+
+      { id: 37, table: `A6`, side: `wall`, role: `員工`, name: `陳郁玲`, mealCode: `B`, meal: `B. 香蒜 Butter 原味大蝦＆香料雞腿排`, drink: `熱紅茶｜無糖` },
+      { id: 38, table: `A6`, side: `wall`, role: `員工眷屬`, name: `黃于安`, mealCode: `E`, meal: `E. 鮭魚燉飯`, drink: `冰黑咖啡｜少冰無糖` },
+      { id: 39, table: `A6`, side: `wall`, role: `員工`, name: `郭峻豪`, mealCode: `C`, meal: `C. 香蒜 Butter 原味大蝦＆碳烤牛小排`, drink: `冰黑咖啡｜少冰無糖` },
+      { id: 40, table: `A6`, side: `wall`, role: `員工眷屬`, name: `陳宥樺`, mealCode: `E`, meal: `E. 鮭魚燉飯`, drink: `冰黑咖啡｜少冰無糖` }
+    ];
+
+    // Exact spatial arrangement pairs from 天空之城座位表 PDF
+    const FLOORPLAN_ORDER = [
+      { id: `A5`, label: `靠窗（近雕像）`, summary: `4C` },
+      { id: `A10`, label: `靠牆`, summary: `1A・1B・2C` },
+      { id: `A4`, label: `靠窗`, summary: `1B・1C・2E` },
+      { id: `A9`, label: `靠牆`, summary: `2B・1C・1E` },
+      { id: `A3`, label: `靠窗`, summary: `2B・1C・1兒童餐` },
+      { id: `A8`, label: `靠牆`, summary: `1A・1B・2C` },
+      { id: `A2`, label: `靠窗`, summary: `2B・2C` },
+      { id: `A7`, label: `靠牆`, summary: `1B・3C` },
+      { id: `A1`, label: `靠窗`, summary: `3C・1E` },
+      { id: `A6`, label: `靠牆`, summary: `1B・1C・2E` }
+    ];
+
+    const DEFAULT_PACK_ITEMS = [
+      { id: `p1`, cat: `保暖穿搭`, title: `防風羽絨／保暖厚外套`, note: `12 月苗栗山區入夜冷，火烤與篝火活動必備` },
+      { id: `p2`, cat: `保暖穿搭`, title: `發熱衣與保暖刷毛中層`, note: `建議洋蔥式穿法，方便室內外活動穿脫` },
+      { id: `p3`, cat: `保暖穿搭`, title: `長褲與兩天一夜換洗衣物（含睡衣）`, note: `搭配夜間森林沐浴後換穿` },
+      { id: `p4`, cat: `保暖穿搭`, title: `暖暖包、毛帽、圍巾或厚襪`, note: `山區晨昏與露營夜露防寒使用` },
+      { id: `p5`, cat: `保暖穿搭`, title: `好走防滑的運動鞋`, note: `天空之城第二停車場步行、有里日子園區、花露漫遊皆須步行` },
+
+      { id: `p6`, cat: `盥洗與生活`, title: `個人盥洗用品（牙刷、牙膏、慣用清潔保養）`, note: `園區提供森林沐浴環境，請依個人習慣自備` },
+      { id: `p7`, cat: `盥洗與生活`, title: `個人毛巾／浴巾與護膚乳液`, note: `山區冬季氣候偏乾，洗後保濕舒適` },
+      { id: `p8`, cat: `盥洗與生活`, title: `保溫瓶或隨身環保水壺`, note: `可於園區飲水機補充熱水與飲用水` },
+      { id: `p9`, cat: `盥洗與生活`, title: `防蚊液與蚊蟲止癢藥膏`, note: `林間、園區內、溫室採果與花園活動建議噴擦` },
+      { id: `p10`, cat: `盥洗與生活`, title: `個人常備藥品（暈車藥、腸胃藥、感冒藥）`, note: `大湖、卓蘭山路彎曲，易暈車同仁請提前準備` },
+      { id: `p11`, cat: `盥洗與生活`, title: `輕便雨具或折疊傘`, note: `山區天候多變，備而不患` },
+
+      { id: `p12`, cat: `活動與證件`, title: `聖誕交換禮物（依特質卡準備）`, note: `準備分享挑選想法與祝福，迎接推理頒獎時間` },
+      { id: `p13`, cat: `活動與證件`, title: `身分證、健保卡及駕照`, note: `入住登記與行車必備證件` },
+      { id: `p14`, cat: `活動與證件`, title: `手機充電線與行動電源`, note: `戶外拍照、導航及查詢座位表必備` },
+      { id: `p15`, cat: `活動與證件`, title: `少量現金、信用卡與環保提袋`, note: `採買伴手禮、溫室採果裝袋或收納換洗衣物` }
+    ];
+
+    // =========================================================================
+    // APPLICATION STATE
+    // =========================================================================
+    let appState = {
+      activeTab: 0,
+      myDinerId: null,
+      dinerSearch: ``,
+      dinerTableFilter: `ALL`,
+      dinerMealFilter: `ALL`,
+      packFilter: `ALL`,
+      checkedIds: [],
+      customItems: []
+    };
+
+    async function saveState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState({
+            activeTab: appState.activeTab,
+            myDinerId: appState.myDinerId,
+            checkedIds: appState.checkedIds,
+            customItems: appState.customItems
+          });
+        }
+      } catch (err) {
+        // Ignore persistence errors silently in restricted environments
+      }
+    }
+
+    async function loadState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (typeof saved.activeTab === `number` && saved.activeTab >= 0 && saved.activeTab <= 4) {
+              appState.activeTab = saved.activeTab;
+            }
+            if (typeof saved.myDinerId === `number`) {
+              appState.myDinerId = saved.myDinerId;
+            }
+            if (Array.isArray(saved.checkedIds)) {
+              appState.checkedIds = saved.checkedIds;
+            }
+            if (Array.isArray(saved.customItems)) {
+              appState.customItems = saved.customItems;
+            }
+          }
+        }
+      } catch (err) {
+        // Fallback to default state
+      }
+    }
+
+    // =========================================================================
+    // NAVIGATION TABS (Hoisted functions)
+    // =========================================================================
+    function switchTab(index) {
+      if (index < 0 || index > 4) return;
+      appState.activeTab = index;
+
+      for (let i = 0; i < 5; i++) {
+        const btn = document.getElementById(`tab-btn-` + i);
+        const panel = document.getElementById(`panel-` + i);
+        const active = (i === index);
+        if (btn) {
+          btn.classList.toggle(`is-active`, active);
+          btn.setAttribute(`aria-selected`, active ? `true` : `false`);
+        }
+        if (panel) {
+          panel.classList.toggle(`is-active`, active);
+        }
+      }
+
+      window.scrollTo({ top: 0, behavior: `smooth` });
+      saveState();
+    }
+
+    // =========================================================================
+    // PAGE 01: SKY CASTLE DINER & FLOORPLAN LOGIC
+    // =========================================================================
+    function getFilteredDiners() {
+      const q = appState.dinerSearch.trim().toLowerCase();
+      return DINERS.filter(function(d) {
+        if (appState.dinerTableFilter !== `ALL` && d.table !== appState.dinerTableFilter) return false;
+        if (appState.dinerMealFilter !== `ALL` && d.mealCode !== appState.dinerMealFilter) return false;
+        if (q) {
+          const haystack = (d.name + ` ` + d.table + ` ` + d.role + ` ` + d.meal + ` ` + d.drink).toLowerCase();
+          if (haystack.indexOf(q) === -1) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderMySeatCard() {
+      const titleEl = document.getElementById(`my-seat-title`);
+      const descEl = document.getElementById(`my-seat-desc`);
+      const clearBtn = document.getElementById(`clear-my-seat-btn`);
+      const ovSeat = document.getElementById(`overview-my-seat`);
+      const ovMeal = document.getElementById(`overview-my-meal`);
+
+      const me = DINERS.find(function(d) { return d.id === appState.myDinerId; });
+
+      if (!me) {
+        if (titleEl) titleEl.textContent = `尚未選擇您的姓名`;
+        if (descEl) descEl.textContent = `在下方輸入姓名搜尋，點擊卡片上的「設為我的座位」，即可將您的桌次、同桌夥伴、主餐與飲料客製（冰塊／甜度）釘選在這裡。`;
+        if (clearBtn) clearBtn.style.display = `none`;
+        if (ovSeat) ovSeat.textContent = `尚未綁定`;
+        if (ovMeal) ovMeal.textContent = `前往 B 查詢並釘選姓名`;
+        return;
+      }
+
+      const tableMates = DINERS.filter(function(d) { return d.table === me.table && d.id !== me.id; })
+        .map(function(d) { return d.name; });
+      const tableMeta = FLOORPLAN_ORDER.find(function(t) { return t.id === me.table; });
+      const sideLabel = tableMeta ? tableMeta.label : ``;
+
+      if (titleEl) {
+        titleEl.textContent = me.name + `｜桌次 ` + me.table + `（` + sideLabel + `）`;
+      }
+      if (descEl) {
+        descEl.innerHTML =
+          `<strong>主餐：</strong>` + escapeHtml(me.meal) +
+          `<br><strong>飲料：</strong>` + escapeHtml(me.drink) +
+          `<br><strong>同桌夥伴：</strong>` + escapeHtml(tableMates.join(`、`));
+      }
+      if (clearBtn) clearBtn.style.display = `inline-flex`;
+      if (ovSeat) ovSeat.textContent = me.table + ` 桌`;
+      if (ovMeal) ovMeal.textContent = me.name + `｜` + me.mealCode + ` 餐`;
+    }
+
+    function renderTableChips() {
+      const wrap = document.getElementById(`table-filter-chips`);
+      if (!wrap) return;
+
+      const tables = [`ALL`, `A1`, `A2`, `A3`, `A4`, `A5`, `A6`, `A7`, `A8`, `A9`, `A10`];
+      let html = ``;
+      tables.forEach(function(t) {
+        const isActive = (appState.dinerTableFilter === t);
+        const label = (t === `ALL`) ? `全部桌次` : (t + ` 桌`);
+        html += `<button type="button" class="chip-btn` + (isActive ? ` is-active` : ``) + `" onclick="selectTableFilter('` + t + `')">` + label + `</button>`;
+      });
+      wrap.innerHTML = html;
+    }
+
+    function renderFloorplan() {
+      const grid = document.getElementById(`floorplan-grid`);
+      if (!grid) return;
+
+      const me = DINERS.find(function(d) { return d.id === appState.myDinerId; });
+      let html = ``;
+
+      FLOORPLAN_ORDER.forEach(function(tbl) {
+        const isSelected = (appState.dinerTableFilter === tbl.id);
+        const isMine = (me && me.table === tbl.id);
+        const members = DINERS.filter(function(d) { return d.table === tbl.id; })
+          .map(function(d) { return d.name.split(` `)[0]; })
+          .join(`、`);
+
+        html += `<button type="button" class="table-btn` +
+          (isSelected ? ` is-selected` : ``) +
+          (isMine ? ` is-mine` : ``) +
+          `" onclick="toggleTableFromMap('` + tbl.id + `')">` +
+          `<div class="table-head-row">` +
+          `<span class="table-id">` + tbl.id + `</span>` +
+          `<span class="pill-tag` + (isMine ? ` is-green` : ``) + `" style="padding: var(--space-xs) var(--space-sm);">` + (isMine ? `我的桌次` : tbl.label) + `</span>` +
+          `</div>` +
+          `<div class="table-sub">` + escapeHtml(members) + `</div>` +
+          `<div class="table-sub mono-code">餐點：` + escapeHtml(tbl.summary) + `</div>` +
+          `</button>`;
+      });
+
+      grid.innerHTML = html;
+    }
+
+    function renderDinerCards() {
+      const container = document.getElementById(`diner-cards-container`);
+      const heading = document.getElementById(`diner-result-heading`);
+      if (!container) return;
+
+      const list = getFilteredDiners();
+      if (heading) {
+        heading.textContent = `顯示 ` + list.length + ` 位用餐名單（共 40 位）`;
+      }
+
+      if (list.length === 0) {
+        container.innerHTML = `<div class="diner-card" style="grid-column: 1 / -1;">` +
+          `<strong>查無符合條件的資料</strong>` +
+          `<p class="muted">請調整關鍵字或點擊「重置篩選」檢視全部 40 位名單。</p>` +
+          `<button type="button" class="btn btn-secondary" onclick="resetDinerFilters()">重置篩選條件</button>` +
+          `</div>`;
+        return;
+      }
+
+      let html = ``;
+      list.forEach(function(d) {
+        const isMe = (appState.myDinerId === d.id);
+        html += `<article class="diner-card` + (isMe ? ` is-me` : ``) + `">` +
+          `<div class="diner-top">` +
+          `<div>` +
+          `<div class="diner-name">` + escapeHtml(d.name) + `</div>` +
+          `<div class="diner-meta">` + escapeHtml(d.role) + `</div>` +
+          `</div>` +
+          `<span class="pill-tag` + (isMe ? ` is-green` : ``) + `">` + d.table + ` 桌</span>` +
+          `</div>` +
+          `<div class="diner-meal">` + escapeHtml(d.meal) + `</div>` +
+          `<div class="diner-drink"><i class="ti ti-cup" aria-hidden="true"></i> ` + escapeHtml(d.drink) + `</div>` +
+          `<button type="button" class="pin-me-btn" onclick="pinMySeat(` + d.id + `)">` +
+          `<i class="ti ` + (isMe ? `ti-pin-filled` : `ti-pin`) + `" aria-hidden="true"></i> ` +
+          (isMe ? `已設為我的座位` : `設為我的座位`) +
+          `</button>` +
+          `</article>`;
+      });
+      container.innerHTML = html;
+    }
+
+    function onDinerSearchInput(val) {
+      appState.dinerSearch = val;
+      renderDinerCards();
+    }
+
+    function onMealFilterChange(val) {
+      appState.dinerMealFilter = val;
+      renderDinerCards();
+    }
+
+    function selectTableFilter(tableId) {
+      appState.dinerTableFilter = tableId;
+      renderTableChips();
+      renderFloorplan();
+      renderDinerCards();
+    }
+
+    function toggleTableFromMap(tableId) {
+      appState.dinerTableFilter = (appState.dinerTableFilter === tableId) ? `ALL` : tableId;
+      renderTableChips();
+      renderFloorplan();
+      renderDinerCards();
+    }
+
+    function resetDinerFilters() {
+      appState.dinerSearch = ``;
+      appState.dinerTableFilter = `ALL`;
+      appState.dinerMealFilter = `ALL`;
+      const input = document.getElementById(`diner-search-input`);
+      const sel = document.getElementById(`meal-filter-select`);
+      if (input) input.value = ``;
+      if (sel) sel.value = `ALL`;
+      renderTableChips();
+      renderFloorplan();
+      renderDinerCards();
+    }
+
+    function pinMySeat(dinerId) {
+      appState.myDinerId = (appState.myDinerId === dinerId) ? null : dinerId;
+      renderMySeatCard();
+      renderFloorplan();
+      renderDinerCards();
+      saveState();
+    }
+
+    function clearMySeat() {
+      appState.myDinerId = null;
+      renderMySeatCard();
+      renderFloorplan();
+      renderDinerCards();
+      saveState();
+    }
+
+    // =========================================================================
+    // PAGE 04: INTERACTIVE PACKING CHECKLIST
+    // =========================================================================
+    function getAllPackItems() {
+      return DEFAULT_PACK_ITEMS.concat(appState.customItems);
+    }
+
+    function renderPackProgress() {
+      const items = getAllPackItems();
+      const total = items.length;
+      const checkedCount = items.filter(function(item) {
+        return appState.checkedIds.indexOf(item.id) !== -1;
+      }).length;
+      const pct = total > 0 ? Math.round((checkedCount / total) * 100) : 0;
+
+      const heading = document.getElementById(`pack-heading`);
+      const bar = document.getElementById(`pack-progress-bar`);
+      const fill = document.getElementById(`pack-progress-fill`);
+      const note = document.getElementById(`pack-status-note`);
+      const ovProgress = document.getElementById(`overview-pack-progress`);
+
+      if (heading) heading.textContent = `已準備 ` + checkedCount + ` / ` + total + ` 項（` + pct + `%）`;
+      if (bar) bar.setAttribute(`aria-valuenow`, String(pct));
+      if (fill) fill.style.width = pct + `%`;
+      if (ovProgress) ovProgress.textContent = checkedCount + ` / ` + total;
+
+      if (note) {
+        if (checkedCount === total && total > 0) {
+          note.textContent = `太棒了！所有物品皆已備妥，祝您在苗栗有里日子度過暖暖聖誕！`;
+        } else {
+          note.textContent = `尚有 ` + (total - checkedCount) + ` 項待確認，勾選後會自動儲存您的進度。`;
+        }
+      }
+    }
+
+    function renderPackFilterChips() {
+      const wrap = document.getElementById(`pack-filter-chips`);
+      if (!wrap) return;
+      const cats = [
+        { id: `ALL`, label: `全部項目` },
+        { id: `UNCHECKED`, label: `未備妥` },
+        { id: `保暖穿搭`, label: `保暖穿搭` },
+        { id: `盥洗與生活`, label: `盥洗與生活` },
+        { id: `活動與證件`, label: `活動與證件` },
+        { id: `安全確認`, label: `安全確認` }
+      ];
+      let html = ``;
+      cats.forEach(function(c) {
+        const active = (appState.packFilter === c.id);
+        html += `<button type="button" class="chip-btn` + (active ? ` is-active` : ``) + `" onclick="setPackFilter('` + c.id + `')">` + c.label + `</button>`;
+      });
+      wrap.innerHTML = html;
+    }
+
+    function renderChecklist() {
+      const ul = document.getElementById(`checklist-container`);
+      if (!ul) return;
+
+      const items = getAllPackItems().filter(function(item) {
+        const isChecked = (appState.checkedIds.indexOf(item.id) !== -1);
+        if (appState.packFilter === `UNCHECKED`) return !isChecked;
+        if (appState.packFilter !== `ALL` && item.cat !== appState.packFilter) return false;
+        return true;
+      });
+
+      if (items.length === 0) {
+        ul.innerHTML = `<li class="check-item" style="justify-content: center; flex-direction: column; padding: var(--space-lg); text-align: center;">` +
+          `<strong>目前篩選分類沒有待顯示項目</strong>` +
+          `<p class="muted">若所有項目皆已完成，可切換回「全部項目」檢視。</p>` +
+          `<button type="button" class="btn btn-secondary" onclick="setPackFilter('ALL')">檢視全部項目</button>` +
+          `</li>`;
+        return;
+      }
+
+      let html = ``;
+      items.forEach(function(item) {
+        const isChecked = (appState.checkedIds.indexOf(item.id) !== -1);
+        const isCustom = (item.id.indexOf(`c_`) === 0);
+        html += `<li class="check-item` + (isChecked ? ` is-checked` : ``) + `">` +
+          `<label class="check-label">` +
+          `<input type="checkbox" class="check-box"` + (isChecked ? ` checked` : ``) + ` onchange="togglePackItem('` + item.id + `')">` +
+          `<div class="check-text-wrap">` +
+          `<span class="check-title">` + escapeHtml(item.title) + `</span>` +
+          `<span class="check-note"><span class="mono-code">` + escapeHtml(item.cat) + `</span>` +
+          (item.note ? ` ・ ` + escapeHtml(item.note) : ``) +
+          `</span>` +
+          `</div>` +
+          `</label>` +
+          (isCustom ? `<button type="button" class="del-item-btn" aria-label="刪除自訂項目" onclick="deleteCustomPackItem('` + item.id + `')"><i class="ti ti-trash" aria-hidden="true"></i></button>` : ``) +
+          `</li>`;
+      });
+      ul.innerHTML = html;
+    }
+
+    function setPackFilter(catId) {
+      appState.packFilter = catId;
+      renderPackFilterChips();
+      renderChecklist();
+    }
+
+    function togglePackItem(itemId) {
+      const idx = appState.checkedIds.indexOf(itemId);
+      if (idx === -1) {
+        appState.checkedIds.push(itemId);
+      } else {
+        appState.checkedIds.splice(idx, 1);
+      }
+      renderPackProgress();
+      renderChecklist();
+      saveState();
+    }
+
+    function addCustomPackItem(event) {
+      event.preventDefault();
+      const input = document.getElementById(`custom-item-input`);
+      const sel = document.getElementById(`custom-cat-select`);
+      const msg = document.getElementById(`custom-form-msg`);
+      if (!input || !sel) return;
+
+      const text = input.value.trim();
+      if (!text) {
+        if (msg) {
+          msg.textContent = `請先輸入要新增的物品名稱，再點擊「新增項目」。`;
+          msg.className = `inline-status is-error`;
+        }
+        return;
+      }
+
+      const newId = `c_` + Date.now();
+      appState.customItems.push({
+        id: newId,
+        cat: sel.value,
+        title: text,
+        note: `個人自訂項目`
+      });
+      input.value = ``;
+      if (msg) {
+        msg.textContent = `已新增「` + text + `」至清單並自動儲存。`;
+        msg.className = `inline-status`;
+      }
+      renderPackProgress();
+      renderChecklist();
+      saveState();
+    }
+
+    function deleteCustomPackItem(itemId) {
+      appState.customItems = appState.customItems.filter(function(item) { return item.id !== itemId; });
+      appState.checkedIds = appState.checkedIds.filter(function(id) { return id !== itemId; });
+      renderPackProgress();
+      renderChecklist();
+      saveState();
+    }
+
+    // Inline two-step confirmation for Reset (No confirm() dialog!)
+    function resetPackingList(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.classList.add(`is-armed`);
+        btn.textContent = `再次點擊確認清空勾選`;
+        setTimeout(function() {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.classList.remove(`is-armed`);
+            btn.textContent = `重置清單`;
+          }
+        }, 4000);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.classList.remove(`is-armed`);
+      btn.textContent = `重置清單`;
+      appState.checkedIds = [];
+      appState.customItems = [];
+      const msg = document.getElementById(`custom-form-msg`);
+      if (msg) {
+        msg.textContent = `已清空所有勾選紀錄與自訂項目。`;
+        msg.className = `inline-status`;
+      }
+      renderPackProgress();
+      renderChecklist();
+      saveState();
+    }
+
+    // =========================================================================
+    // UTILITIES & BOOTSTRAP
+    // =========================================================================
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`)
+        .replace(/'/g, `&#39;`);
+    }
+
+    async function initApp() {
+      await loadState();
+
+      // Apply loaded activeTab without smooth scroll jump on first load
+      for (let i = 0; i < 5; i++) {
+        const btn = document.getElementById(`tab-btn-` + i);
+        const panel = document.getElementById(`panel-` + i);
+        const active = (i === appState.activeTab);
+        if (btn) {
+          btn.classList.toggle(`is-active`, active);
+          btn.setAttribute(`aria-selected`, active ? `true` : `false`);
+        }
+        if (panel) {
+          panel.classList.toggle(`is-active`, active);
+        }
+      }
+
+      renderMySeatCard();
+      renderTableChips();
+      renderFloorplan();
+      renderDinerCards();
+      renderPackProgress();
+      renderPackFilterChips();
+      renderChecklist();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    function closeParkMedia() {
+      const dialog = document.getElementById(`park-media-dialog`);
+      if (!dialog) return;
+      const content = document.getElementById(`park-dialog-content`);
+      if (content) {
+        const video = content.querySelector(`video`);
+        if (video) video.pause();
+        content.replaceChildren();
+      }
+      if (dialog.open) dialog.close();
+    }
+
+    function openParkMedia(item) {
+      const dialog = document.getElementById(`park-media-dialog`);
+      const content = document.getElementById(`park-dialog-content`);
+      const title = document.getElementById(`park-dialog-title`);
+      if (!dialog || !content) return;
+
+      content.replaceChildren();
+      const img = item.querySelector(`img`);
+      const video = item.querySelector(`video`);
+      const caption = item.querySelector(`figcaption`);
+
+      if (img) {
+        const enlarged = document.createElement(`img`);
+        enlarged.src = img.src;
+        enlarged.alt = img.alt || (caption ? caption.textContent : `園區照片`);
+        content.appendChild(enlarged);
+      } else if (video) {
+        const source = video.querySelector(`source`);
+        const enlarged = document.createElement(`video`);
+        enlarged.controls = true;
+        enlarged.autoplay = true;
+        enlarged.playsInline = true;
+        enlarged.setAttribute(`aria-label`, video.getAttribute(`aria-label`) || (caption ? caption.textContent : `園區影片`));
+        if (source) {
+          const enlargedSource = document.createElement(`source`);
+          enlargedSource.src = source.src;
+          enlargedSource.type = source.type;
+          enlarged.appendChild(enlargedSource);
+        }
+        content.appendChild(enlarged);
+      }
+
+      if (title) title.textContent = caption ? caption.textContent : `園區影像`;
+      if (typeof dialog.showModal === `function`) {
+        dialog.showModal();
+      } else {
+        dialog.setAttribute(`open`, ``);
+      }
+    }
+
+    function setupParkMediaViewer() {
+      const dialog = document.getElementById(`park-media-dialog`);
+      const closeButton = document.getElementById(`park-dialog-close`);
+      if (closeButton) closeButton.addEventListener(`click`, closeParkMedia);
+      if (dialog) {
+        dialog.addEventListener(`click`, function(event) {
+          if (event.target === dialog) closeParkMedia();
+        });
+        dialog.addEventListener(`close`, function() {
+          const content = document.getElementById(`park-dialog-content`);
+          if (!content) return;
+          const video = content.querySelector(`video`);
+          if (video) video.pause();
+        });
+      }
+
+      document.querySelectorAll(`.park-shot, .park-video, .guide-image-item`).forEach(function(item) {
+        item.setAttribute(`role`, `button`);
+        item.setAttribute(`tabindex`, `0`);
+        item.setAttribute(`aria-label`, `開啟完整照片或影片：` + (item.querySelector(`figcaption`)?.textContent || `園區影像`));
+        item.addEventListener(`click`, function() { openParkMedia(item); });
+        item.addEventListener(`keydown`, function(event) {
+          if (event.key === `Enter` || event.key === ` `) {
+            event.preventDefault();
+            openParkMedia(item);
+          }
+        });
+      });
+    }
+
+    document.addEventListener(`DOMContentLoaded`, function() {
+      initApp();
+      setupParkMediaViewer();
+      const tablist = document.querySelector(`.tab-nav`);
+      if (tablist) {
+        tablist.addEventListener(`keydown`, function(e) {
+          if (e.key === `ArrowRight`) {
+            e.preventDefault();
+            const next = (appState.activeTab + 1) % 5;
+            switchTab(next);
+            const nextBtn = document.getElementById(`tab-btn-` + next);
+            if (nextBtn) nextBtn.focus();
+          } else if (e.key === `ArrowLeft`) {
+            e.preventDefault();
+            const prev = (appState.activeTab + 4) % 5;
+            switchTab(prev);
+            const prevBtn = document.getElementById(`tab-btn-` + prev);
+            if (prevBtn) prevBtn.focus();
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
